@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMA Roof Solutions | Commercial Roofing | Dallas, TX</title>
+<style>
+  :root { --dark: #111827; --red: #dc2626; --gray: #4b5563; --light: #fef2f2; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; }
+  nav { background: var(--dark); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+  .logo { color: #fff; font-size: 1.3rem; font-weight: 900; letter-spacing: 2px; }
+  .logo span { color: var(--red); }
+  nav ul { list-style: none; display: flex; gap: 2rem; }
+  nav a { color: #99aab5; font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+  nav a:hover { color: var(--red); }
+  .ncta { background: var(--red); color: #fff !important; padding: 0.45rem 1.2rem; border-radius: 4px; }
+  .hero { background: linear-gradient(155deg, #080c10 0%, var(--dark) 60%, #1c0808 100%); color: #fff; padding: 6rem 2rem 5rem; text-align: center; }
+  .hero-tag { display: inline-block; background: rgba(220,38,38,0.15); border: 1px solid var(--red); color: #fca5a5; padding: 0.35rem 1.1rem; border-radius: 20px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 1.5rem; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 900; line-height: 1.15; margin-bottom: 1.2rem; }
+  .hero h1 span { color: var(--red); }
+  .hero p { color: #8fa8bb; font-size: 1.1rem; max-width: 620px; margin: 0 auto 2.5rem; line-height: 1.75; }
+  .hbtns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn-r { background: var(--red); color: #fff; padding: 0.9rem 2rem; border-radius: 5px; font-weight: 700; text-decoration: none; }
+  .btn-ol { border: 2px solid rgba(255,255,255,0.2); color: #fff; padding: 0.9rem 2rem; border-radius: 5px; font-weight: 600; text-decoration: none; }
+  .stats { background: var(--red); display: flex; justify-content: center; gap: 4rem; padding: 1.5rem; flex-wrap: wrap; color: #fff; }
+  .stat-n { font-size: 1.7rem; font-weight: 900; text-align: center; }
+  .stat-l { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.88; text-align: center; }
+  section { padding: 5rem 2rem; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .stag { color: var(--red); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 0.4rem; }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); font-weight: 900; color: var(--dark); margin-bottom: 0.8rem; }
+  .sub { color: var(--gray); line-height: 1.7; margin-bottom: 3rem; max-width: 600px; }
+  .sbg { background: var(--light); }
+  .sg { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2rem; }
+  .sc { background: #fff; border-radius: 10px; padding: 2rem; border-top: 4px solid var(--red); box-shadow: 0 2px 14px rgba(0,0,0,0.06); }
+  .sc-icon { font-size: 2.5rem; margin-bottom: 0.8rem; }
+  .sc h3 { color: var(--dark); font-size: 1.05rem; margin-bottom: 0.5rem; }
+  .sc p { color: var(--gray); font-size: 0.9rem; line-height: 1.6; }
+  .form-bg { background: #fff; }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+  .fi p { color: var(--gray); line-height: 1.7; margin-top: 1rem; }
+  .fi-facts { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.8rem; }
+  .fi-fact { color: var(--gray); font-size: 0.92rem; display: flex; gap: 0.6rem; }
+  .fi-fact::before { content: '→'; color: var(--red); font-weight: 700; flex-shrink: 0; }
+  form { background: var(--light); border-radius: 12px; padding: 2.5rem; }
+  form h3 { color: var(--dark); margin-bottom: 1.5rem; }
+  .fg { margin-bottom: 1rem; }
+  .fg label { display: block; font-size: 0.8rem; font-weight: 700; color: var(--gray); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.35rem; }
+  .fg input, .fg select, .fg textarea { width: 100%; border: 1.5px solid #cdd; border-radius: 6px; padding: 0.7rem 0.9rem; font-size: 0.95rem; background: #fff; outline: none; transition: border-color 0.2s; }
+  .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--red); }
+  .fg textarea { height: 85px; resize: vertical; }
+  form button { width: 100%; background: var(--red); color: #fff; border: none; padding: 0.95rem; border-radius: 6px; font-size: 1rem; font-weight: 700; cursor: pointer; }
+  footer { background: #060a0e; color: #5a7080; padding: 2.5rem 2rem; text-align: center; font-size: 0.85rem; }
+  footer strong { color: #fca5a5; }
+  @media(max-width:768px){ nav ul{display:none;} .form-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">AMA <span>ROOF SOLUTIONS</span></div>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact" class="ncta">Free Estimate</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-tag">Commercial Roofing — Dallas, TX</div>
+  <h1>Built to Cover.<br><span>Built to Last.</span></h1>
+  <p>AMA Roof Solutions is a premier commercial roofing contractor based in Dallas, TX. With $5M–10M in annual revenue, we protect commercial properties across North Texas with expert installation, repair, and maintenance.</p>
+  <div class="hbtns">
+    <a href="#contact" class="btn-r">Free Estimate</a>
+    <a href="#services" class="btn-ol">Our Services</a>
+  </div>
+</section>
+
+<div class="stats">
+  <div><div class="stat-n">$5M–10M</div><div class="stat-l">Annual Revenue</div></div>
+  <div><div class="stat-n">Dallas</div><div class="stat-l">TX Based</div></div>
+  <div><div class="stat-n">Commercial</div><div class="stat-l">Roofing Specialists</div></div>
+  <div><div class="stat-n">Licensed</div><div class="stat-l">& Insured</div></div>
+</div>
+
+<section class="sbg" id="services">
+  <div class="container">
+    <div class="stag">What We Do</div>
+    <h2>Commercial Roofing Solutions</h2>
+    <p class="sub">AMA Roof Solutions provides comprehensive commercial roofing services — from new installations to emergency repairs — backed by quality workmanship and warranty.</p>
+    <div class="sg">
+      <div class="sc"><div class="sc-icon">🏢</div><h3>Commercial Roof Installation</h3><p>New commercial roof installations using TPO, EPDM, metal, and built-up roofing systems for any building type.</p></div>
+      <div class="sc"><div class="sc-icon">🔧</div><h3>Roof Repair & Restoration</h3><p>Expert repair and restoration services to extend roof life and prevent costly water damage.</p></div>
+      <div class="sc"><div class="sc-icon">🔍</div><h3>Roof Inspections</h3><p>Comprehensive roof inspections with detailed reports — ideal for property acquisitions and maintenance planning.</p></div>
+      <div class="sc"><div class="sc-icon">📋</div><h3>Maintenance Programs</h3><p>Scheduled maintenance programs to protect your roofing investment and maximize lifespan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="form-bg" id="contact">
+  <div class="container">
+    <div class="form-grid">
+      <div class="fi">
+        <div class="stag">Contact Us</div>
+        <h2>Get a Free Roof Estimate</h2>
+        <p>Protect your property with a trusted Dallas commercial roofing contractor. Contact AMA Roof Solutions for a free estimate.</p>
+        <div class="fi-facts">
+          <div class="fi-fact">Headquarters: Dallas, Texas</div>
+          <div class="fi-fact">Serving North Texas commercial properties</div>
+          <div class="fi-fact">Licensed, bonded & insured</div>
+          <div class="fi-fact">Free estimates on all projects</div>
+        </div>
+      </div>
+      <form onsubmit="handleSubmit(event)">
+        <h3>Request a Free Estimate</h3>
+        <div class="fg"><label>Name</label><input type="text" placeholder="Your full name" required></div>
+        <div class="fg"><label>Company / Property</label><input type="text" placeholder="Company or property name"></div>
+        <div class="fg"><label>Phone</label><input type="tel" placeholder="(214) 555-0100" required></div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="you@company.com"></div>
+        <div class="fg"><label>Service Type</label>
+          <select>
+            <option>New Roof Installation</option>
+            <option>Roof Repair</option>
+            <option>Roof Restoration</option>
+            <option>Inspection</option>
+            <option>Maintenance Program</option>
+          </select>
+        </div>
+        <div class="fg"><label>Project Details</label><textarea placeholder="Property type, square footage, current condition..."></textarea></div>
+        <button type="submit">Get Free Estimate →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <strong>AMA ROOF SOLUTIONS</strong><br>
+  Dallas, Texas &nbsp;|&nbsp; Commercial Roofing Specialists<br><br>
+  <span style="opacity:0.4">© 2026 AMA Roof Solutions. All rights reserved. Licensed & Insured.</span>
+</footer>
+
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button');
+  btn.textContent = '✓ Estimate Request Sent!';
+  btn.style.background = '#991b1b';
+  btn.disabled = true;
+}
+</script>
+</body>
+</html>
